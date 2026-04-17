@@ -1,0 +1,24 @@
+.product-image {
+  width: 150px;
+  height: 150px;
+}
+.product-item {
+    margin-top: 50px;
+}
+li {
+    list-style-type: none;
+}
+.add-btn {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+
+}
+.cart {
+    background-color: blue;
+    color: bisque;
+    position: sticky;
+    top: 0;
+    padding: 20px;
+}
